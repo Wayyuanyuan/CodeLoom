@@ -1,0 +1,27 @@
+config.yaml
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+dist/
+build/
+.idea/
+.vscode/
+.codeloom/
+.claude/
+CLAUDE.md
+
+# conda
+.envs/
+*.env/
+
+# Not for upload to GitHub
+coding_test/
+references/
+requirements/
+tests/
+claude code 分析.md
+CODELOOM.md
+plan.md
+setup_conda.bat
+setup_conda.sh

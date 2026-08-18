@@ -1,0 +1,19 @@
+name: codeloom
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+    - hatchling
+    - textual>=2.1.0
+    - anthropic>=0.42.0
+    - openai>=1.60.0
+    - pyyaml>=6.0
+    - pydantic>=2.0
+    - mcp>=1.12.0
+    - httpx>=0.27.0
+    - pytest>=9.0.3
+    - pytest-asyncio>=1.3.0
+    - -e .
